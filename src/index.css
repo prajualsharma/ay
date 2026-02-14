@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+/* Tailwind v4 theme customization */
+@theme {
+  --font-display: "Great Vibes", cursive;
+  --font-script: "Dancing Script", cursive;
+  --font-sans: "Nunito", system-ui, sans-serif;
+  --color-cream: #faf8f5;
+  --color-ivory: #fffef9;
+  --color-rose: #c86b6b;
+  --color-burgundy: #722f37;
+  --color-gold: #c9a86c;
+  --color-soft-pink: #e8d5d5;
+}
+
+/* Google Fonts - loaded in index.html */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory);
+    color: var(--color-burgundy);
+  }
+  .font-display {
+    font-family: "Great Vibes", cursive;
+    letter-spacing: 0.02em;
+  }
+  .font-script {
+    font-family: "Dancing Script", cursive;
+  }
+  .text-glow {
+    text-shadow: 0 0 12px rgba(200, 107, 107, 0.2);
+    transition: text-shadow 0.3s ease, transform 0.3s ease;
+  }
+  .text-glow:hover {
+    text-shadow: 0 0 24px rgba(200, 107, 107, 0.5);
+  }
+}

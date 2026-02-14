@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" fill="none">
+  <!-- Ayushi - arms extended forward to receive the rose from Prajual -->
+  <ellipse cx="60" cy="130" rx="22" ry="8" fill="#722f37" opacity="0.3"/>
+  <!-- Dress/skirt -->
+  <path d="M35 95 L60 130 L85 95 Q85 70 60 70 Q35 70 35 95 Z" fill="#c86b6b"/>
+  <!-- Body -->
+  <ellipse cx="60" cy="75" rx="18" ry="24" fill="#e8d5d5"/>
+  <!-- Arms extended forward toward center to receive rose -->
+  <path d="M42 72 Q28 82 22 92" stroke="#e8c9a8" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M78 72 Q62 82 56 92" stroke="#e8c9a8" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <!-- Head -->
+  <circle cx="60" cy="38" r="22" fill="#e8c9a8"/>
+  <!-- Hair -->
+  <path d="M38 25 Q30 50 45 55 Q50 40 60 35 Q70 40 75 55 Q90 50 82 25 Q70 15 60 18 Q50 15 38 25" fill="#3d2817"/>
+  <!-- Face -->
+  <ellipse cx="52" cy="36" rx="2" ry="2.5" fill="#2d1810"/>
+  <ellipse cx="68" cy="36" rx="2" ry="2.5" fill="#2d1810"/>
+  <path d="M54 46 Q60 52 66 46" stroke="#722f37" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <!-- Blush -->
+  <ellipse cx="42" cy="48" rx="4" ry="2" fill="#e8a0a0" opacity="0.6"/>
+  <ellipse cx="78" cy="48" rx="4" ry="2" fill="#e8a0a0" opacity="0.6"/>
+</svg>
